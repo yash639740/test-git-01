@@ -45,6 +45,7 @@ public class StreamApi01 {
 //        System.out.println(collect);
 
 
+        System.out.println("StreamApi01");
 
 
 
